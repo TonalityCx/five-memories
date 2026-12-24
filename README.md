@@ -1,6 +1,6 @@
 # 我好像在哪见过你 · 五排数字纪念馆
 
-日系极简艺术杂志风的私人纪念馆。Vue 3 + TypeScript + Vite + Vue Router + Pinia + SCSS。
+日系极简艺术杂志风的五排纪念馆。Vue 3 + TypeScript + Vite + Vue Router + Pinia + SCSS。
 
 ## 本地开发
 
@@ -26,4 +26,8 @@ npm run build
 - `src/styles`：保留原本的视觉规则及样式变量。
 - `dist`：构建后的静态部署产物。
 
-当前不接入数据库和账号系统；站点托管权限维持私有。
+当前暂不接入数据库和账号系统。仓库与 GitHub Pages 站点公开；后续接入 Supabase 时应通过 Auth、RLS 和私有存储保护私人数据。
+
+## 自动部署
+
+向 `main` 推送代码后，GitHub Actions 使用 Node.js 22、`npm ci` 和 `npm run build` 构建项目，并将 `dist` 发布到 GitHub Pages。

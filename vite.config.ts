@@ -5,4 +5,9 @@ export default defineConfig({
   base: './',
   plugins: [vue()],
   build: { outDir: 'dist', emptyOutDir: true },
+  server: {
+    host: true, // 监听 0.0.0.0，允许局域网访问
+    port: 5173,
+    strictPort: true,
+  },
 })
